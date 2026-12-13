@@ -17,6 +17,11 @@ secrets.sh
 .config/nvim/swap/
 .config/nvim/backup/
 .config/nvim/shada/
+/nvim/.config/nvim/.netrwhist
+/nvim/.config/nvim/undo/
+/nvim/.config/nvim/swap/
+/nvim/.config/nvim/backup/
+/nvim/.config/nvim/shada/
 # Descomenta la siguiente línea solo si NO quieres fijar versiones de plugins
 .config/nvim/lazy-lock.json
 /nvim/.config/nvim/lazy-lock.json
