@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# DESC: Traduce de igles a espanol la palabra tipeada por el usuario en un cuadro de wofi.
+
 # ~/.local/bin/zathura-translate-manual
 
 # Pedir texto directamente con wofi
