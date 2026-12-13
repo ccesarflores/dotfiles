@@ -18,7 +18,8 @@ secrets.sh
 .config/nvim/backup/
 .config/nvim/shada/
 # Descomenta la siguiente línea solo si NO quieres fijar versiones de plugins
-# .config/nvim/lazy-lock.json
+.config/nvim/lazy-lock.json
+/nvim/.config/nvim/lazy-lock.json
 
 ### Vim (Toptal) ###
 [._]*.s[a-v][a-z]
