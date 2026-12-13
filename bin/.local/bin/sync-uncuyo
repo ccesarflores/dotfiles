@@ -5,10 +5,7 @@
 LOCAL_LOG="$HOME/.sync-log-local.txt"
 SYNCED_LOG="$HOME/uncuyo/.sync-log.txt"
 LOCAL_DIR="$HOME/uncuyo/"
-# En laptop exo:
 REMOTE="UNCuyo:lcc"
-# En laptop hp:
-# REMOTE="onedrive:lcc"
 
 # Funciones internas de log
 log-local() {
